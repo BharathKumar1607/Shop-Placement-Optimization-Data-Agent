@@ -28,3 +28,12 @@ Instead of hard-coding SQL queries, this agent is given tools and instructions. 
 2. **Schema Discovery:** It uses the MCP toolset to list BigQuery tables and read column definitions.
 3. **Execution:** It writes and executes SQL queries through the MCP bridge.
 4. **Reasoning:** It analyzes the numerical results (e.g., commute volume, subscriber percentages, geographic diversity) and formats a strategic, human-readable recommendation.
+
+## 💻 Local Setup & Development
+
+To run this agent locally on your machine:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/BharathKumar1607/Shop-Placement-Optimization-Data-Agent.git](https://github.com/BharathKumar1607/Shop-Placement-Optimization-Data-Agent.git)
+   cd Shop-Placement-Optimization-Data-Agent
